@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/exit-on-epipe/)** | **[npm](https://www.npmjs.com/package/@stackline/exit-on-epipe)** | **[Issues](https://github.com/alexandroit/stackline-exit-on-epipe/issues)** | **[Repository](https://github.com/alexandroit/stackline-exit-on-epipe)**
 
-**Current package version:** `1.0.3`
+**Current package version:** `1.0.4`
 
 ---
+
+## What's new in 1.0.4
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 3).
 
 ## Why this package?
 
@@ -66,7 +74,7 @@ $ node t.js  | head -n 1
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/exit-on-epipe@1.0.3` |
+| Package | `@stackline/exit-on-epipe@1.0.4` |
 | Supported Node.js | `>=20.19.0` |
 | Module entry | `./exit-on-epipe` (CommonJS) |
 | Runtime dependencies | 0 direct dependencies |
